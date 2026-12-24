@@ -1,0 +1,543 @@
+{
+ "versao": 1,
+ "fonte": "Conab, Portal de Informações (preços agropecuários mensais por UF)",
+ "link": "https://portaldeinformacoes.conab.gov.br/download-arquivos.html",
+ "uf": "SC",
+ "coletadoEm": "2026-12-24T11:48:27.457Z",
+ "arquivoAtualizadoEm": "2026-12-23",
+ "series": [
+  {
+   "id": "milho-produtor",
+   "nome": "Milho em grão",
+   "nivel": "Recebido pelo produtor",
+   "produtoApp": "milho",
+   "unidade": "kg",
+   "pontos": [
+    {
+     "mes": "2025-12",
+     "valor4": 10400,
+     "n": 1
+    },
+    {
+     "mes": "2026-01",
+     "valor4": 10100,
+     "n": 1
+    },
+    {
+     "mes": "2026-02",
+     "valor4": 9500,
+     "n": 1
+    },
+    {
+     "mes": "2026-03",
+     "valor4": 9700,
+     "n": 1
+    },
+    {
+     "mes": "2026-04",
+     "valor4": 9700,
+     "n": 1
+    },
+    {
+     "mes": "2026-05",
+     "valor4": 9600,
+     "n": 1
+    },
+    {
+     "mes": "2026-06",
+     "valor4": 9700,
+     "n": 1
+    },
+    {
+     "mes": "2026-07",
+     "valor4": 9600,
+     "n": 1
+    },
+    {
+     "mes": "2026-08",
+     "valor4": 10000,
+     "n": 1
+    },
+    {
+     "mes": "2026-09",
+     "valor4": 10500,
+     "n": 1
+    },
+    {
+     "mes": "2026-10",
+     "valor4": 9800,
+     "n": 1
+    },
+    {
+     "mes": "2026-11",
+     "valor4": 9700,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "milho-atacado",
+   "nome": "Milho em grão",
+   "nivel": "Atacado",
+   "produtoApp": "milho",
+   "unidade": "kg",
+   "pontos": [
+    {
+     "mes": "2025-12",
+     "valor4": 11700,
+     "n": 1
+    },
+    {
+     "mes": "2026-01",
+     "valor4": 12100,
+     "n": 1
+    },
+    {
+     "mes": "2026-02",
+     "valor4": 11800,
+     "n": 1
+    },
+    {
+     "mes": "2026-03",
+     "valor4": 11900,
+     "n": 1
+    },
+    {
+     "mes": "2026-04",
+     "valor4": 11900,
+     "n": 1
+    },
+    {
+     "mes": "2026-05",
+     "valor4": 11400,
+     "n": 1
+    },
+    {
+     "mes": "2026-06",
+     "valor4": 11500,
+     "n": 1
+    },
+    {
+     "mes": "2026-07",
+     "valor4": 11600,
+     "n": 1
+    },
+    {
+     "mes": "2026-08",
+     "valor4": 12100,
+     "n": 1
+    },
+    {
+     "mes": "2026-09",
+     "valor4": 12300,
+     "n": 1
+    },
+    {
+     "mes": "2026-10",
+     "valor4": 12000,
+     "n": 1
+    },
+    {
+     "mes": "2026-11",
+     "valor4": 11500,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "soja-produtor",
+   "nome": "Soja em grão",
+   "nivel": "Recebido pelo produtor",
+   "produtoApp": "soja",
+   "unidade": "kg",
+   "pontos": [
+    {
+     "mes": "2025-12",
+     "valor4": 20600,
+     "n": 1
+    },
+    {
+     "mes": "2026-01",
+     "valor4": 19900,
+     "n": 1
+    },
+    {
+     "mes": "2026-02",
+     "valor4": 19500,
+     "n": 1
+    },
+    {
+     "mes": "2026-03",
+     "valor4": 19800,
+     "n": 1
+    },
+    {
+     "mes": "2026-04",
+     "valor4": 19500,
+     "n": 1
+    },
+    {
+     "mes": "2026-05",
+     "valor4": 19200,
+     "n": 1
+    },
+    {
+     "mes": "2026-06",
+     "valor4": 19400,
+     "n": 1
+    },
+    {
+     "mes": "2026-07",
+     "valor4": 20300,
+     "n": 1
+    },
+    {
+     "mes": "2026-08",
+     "valor4": 21900,
+     "n": 1
+    },
+    {
+     "mes": "2026-09",
+     "valor4": 23400,
+     "n": 1
+    },
+    {
+     "mes": "2026-10",
+     "valor4": 23000,
+     "n": 1
+    },
+    {
+     "mes": "2026-11",
+     "valor4": 23400,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "soja-atacado",
+   "nome": "Soja em grão",
+   "nivel": "Atacado",
+   "produtoApp": "soja",
+   "unidade": "kg",
+   "pontos": [
+    {
+     "mes": "2025-12",
+     "valor4": 22900,
+     "n": 1
+    },
+    {
+     "mes": "2026-01",
+     "valor4": 22100,
+     "n": 1
+    },
+    {
+     "mes": "2026-02",
+     "valor4": 21500,
+     "n": 1
+    },
+    {
+     "mes": "2026-03",
+     "valor4": 21800,
+     "n": 1
+    },
+    {
+     "mes": "2026-04",
+     "valor4": 21500,
+     "n": 1
+    },
+    {
+     "mes": "2026-05",
+     "valor4": 21000,
+     "n": 1
+    },
+    {
+     "mes": "2026-06",
+     "valor4": 21000,
+     "n": 1
+    },
+    {
+     "mes": "2026-07",
+     "valor4": 22000,
+     "n": 1
+    },
+    {
+     "mes": "2026-08",
+     "valor4": 23100,
+     "n": 1
+    },
+    {
+     "mes": "2026-09",
+     "valor4": 25100,
+     "n": 1
+    },
+    {
+     "mes": "2026-10",
+     "valor4": 24900,
+     "n": 1
+    },
+    {
+     "mes": "2026-11",
+     "valor4": 25000,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "trigo-produtor",
+   "nome": "Trigo em grão",
+   "nivel": "Recebido pelo produtor",
+   "produtoApp": null,
+   "unidade": "kg",
+   "pontos": [
+    {
+     "mes": "2025-12",
+     "valor4": 10100,
+     "n": 1
+    },
+    {
+     "mes": "2026-01",
+     "valor4": 10300,
+     "n": 1
+    },
+    {
+     "mes": "2026-02",
+     "valor4": 10000,
+     "n": 1
+    },
+    {
+     "mes": "2026-03",
+     "valor4": 10100,
+     "n": 1
+    },
+    {
+     "mes": "2026-04",
+     "valor4": 10200,
+     "n": 1
+    },
+    {
+     "mes": "2026-05",
+     "valor4": 10800,
+     "n": 1
+    },
+    {
+     "mes": "2026-06",
+     "valor4": 11000,
+     "n": 1
+    },
+    {
+     "mes": "2026-07",
+     "valor4": 11600,
+     "n": 1
+    },
+    {
+     "mes": "2026-08",
+     "valor4": 12100,
+     "n": 1
+    },
+    {
+     "mes": "2026-09",
+     "valor4": 12500,
+     "n": 1
+    },
+    {
+     "mes": "2026-10",
+     "valor4": 13000,
+     "n": 1
+    },
+    {
+     "mes": "2026-11",
+     "valor4": 13300,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "leite-produtor",
+   "nome": "Leite de vaca",
+   "nivel": "Recebido pelo produtor",
+   "produtoApp": "leite",
+   "unidade": "kg",
+   "pontos": [
+    {
+     "mes": "2025-12",
+     "valor4": 21000,
+     "n": 1
+    },
+    {
+     "mes": "2026-01",
+     "valor4": 20400,
+     "n": 1
+    },
+    {
+     "mes": "2026-02",
+     "valor4": 20000,
+     "n": 1
+    },
+    {
+     "mes": "2026-03",
+     "valor4": 20600,
+     "n": 1
+    },
+    {
+     "mes": "2026-04",
+     "valor4": 22400,
+     "n": 1
+    },
+    {
+     "mes": "2026-05",
+     "valor4": 21900,
+     "n": 1
+    },
+    {
+     "mes": "2026-06",
+     "valor4": 23500,
+     "n": 1
+    },
+    {
+     "mes": "2026-07",
+     "valor4": 24200,
+     "n": 1
+    },
+    {
+     "mes": "2026-08",
+     "valor4": 25300,
+     "n": 1
+    },
+    {
+     "mes": "2026-09",
+     "valor4": 25000,
+     "n": 1
+    },
+    {
+     "mes": "2026-10",
+     "valor4": 25000,
+     "n": 1
+    },
+    {
+     "mes": "2026-11",
+     "valor4": 25700,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "ureia",
+   "nome": "Ureia",
+   "nivel": "Pago pelo produtor",
+   "produtoApp": "ureia",
+   "unidade": "kg",
+   "pontos": [
+    {
+     "mes": "2026-03",
+     "valor4": 33800,
+     "n": 1
+    },
+    {
+     "mes": "2026-09",
+     "valor4": 34350,
+     "n": 2
+    }
+   ]
+  },
+  {
+   "id": "superfosfato-simples",
+   "nome": "Superfosfato simples",
+   "nivel": "Pago pelo produtor",
+   "produtoApp": null,
+   "unidade": "kg",
+   "pontos": [
+    {
+     "mes": "2026-03",
+     "valor4": 17000,
+     "n": 1
+    },
+    {
+     "mes": "2026-09",
+     "valor4": 27100,
+     "n": 2
+    }
+   ]
+  },
+  {
+   "id": "cloreto-potassio",
+   "nome": "Cloreto de potássio",
+   "nivel": "Pago pelo produtor",
+   "produtoApp": null,
+   "unidade": "kg",
+   "pontos": [
+    {
+     "mes": "2026-03",
+     "valor4": 28800,
+     "n": 1
+    },
+    {
+     "mes": "2026-09",
+     "valor4": 28400,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "calcario-dolomitico",
+   "nome": "Calcário dolomítico",
+   "nivel": "Pago pelo produtor",
+   "produtoApp": null,
+   "unidade": "kg",
+   "pontos": [
+    {
+     "mes": "2026-03",
+     "valor4": 2100,
+     "n": 2
+    },
+    {
+     "mes": "2026-09",
+     "valor4": 2750,
+     "n": 2
+    }
+   ]
+  },
+  {
+   "id": "semente-aveia",
+   "nome": "Semente de aveia",
+   "nivel": "Pago pelo produtor",
+   "produtoApp": null,
+   "unidade": "kg",
+   "pontos": [
+    {
+     "mes": "2026-03",
+     "valor4": 19000,
+     "n": 1
+    },
+    {
+     "mes": "2026-09",
+     "valor4": 22700,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "oleo-diesel",
+   "nome": "Óleo diesel",
+   "nivel": "Pago pelo produtor",
+   "produtoApp": null,
+   "unidade": "kg",
+   "pontos": [
+    {
+     "mes": "2026-03",
+     "valor4": 70600,
+     "n": 1
+    },
+    {
+     "mes": "2026-07",
+     "valor4": 69200,
+     "n": 1
+    },
+    {
+     "mes": "2026-09",
+     "valor4": 70900,
+     "n": 1
+    }
+   ]
+  }
+ ]
+}

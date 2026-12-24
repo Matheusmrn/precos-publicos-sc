@@ -1,0 +1,9 @@
+{
+  "name": "coletor-precos-publicos",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "coletar": "node coletar.mjs",
+    "test": "node --test"
+  }
+}
