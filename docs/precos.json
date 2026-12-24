@@ -3,8 +3,8 @@
  "fonte": "Conab, Portal de Informações (preços agropecuários mensais por UF)",
  "link": "https://portaldeinformacoes.conab.gov.br/download-arquivos.html",
  "uf": "SC",
- "coletadoEm": "2026-12-24T11:48:27.457Z",
- "arquivoAtualizadoEm": "2026-12-23",
+ "coletadoEm": "2026-12-24T13:10:21.363Z",
+ "arquivoAtualizadoEm": "2026-12-24",
  "series": [
   {
    "id": "milho-produtor",
