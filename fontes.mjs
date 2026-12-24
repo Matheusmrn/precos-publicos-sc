@@ -33,12 +33,12 @@ export const SERIES_ANP = [
 
 /** Séries do Banco Mundial: começo do nome da coluna na aba "Monthly Prices". */
 export const SERIES_BM = [
-  { id: 'ureia-mundo', coluna: 'Urea', nome: 'Ureia (mercado internacional)', nivel: 'Oriente Médio, embarcada (FOB)', mostrar: 't' },
-  { id: 'cloreto-potassio-mundo', coluna: 'Potassium chloride', nome: 'Cloreto de potássio (mercado internacional)', nivel: 'Chegando ao Brasil (CFR)', mostrar: 't' },
-  { id: 'dap-mundo', coluna: 'DAP', nome: 'Fosfato diamônico, DAP (mercado internacional)', nivel: 'Golfo dos EUA, embarcado (FOB)', mostrar: 't' },
-  { id: 'milho-mundo', coluna: 'Maize', nome: 'Milho (mercado internacional)', nivel: 'Golfo dos EUA, embarcado (FOB)', mostrar: 'saca' },
-  { id: 'soja-mundo', coluna: 'Soybeans', nome: 'Soja (mercado internacional)', nivel: 'Golfo dos EUA, embarcada (FOB)', mostrar: 'saca' },
-  { id: 'farelo-soja-mundo', coluna: 'Soybean meal', nome: 'Farelo de soja (mercado internacional)', nivel: 'Roterdã, embarcado (FOB)', mostrar: 't' },
+  { id: 'ureia-mundo', coluna: 'Urea', nome: 'Ureia', nivel: 'Oriente Médio, embarcada (FOB)', mostrar: 't' },
+  { id: 'cloreto-potassio-mundo', coluna: 'Potassium chloride', nome: 'Cloreto de potássio', nivel: 'Chegando ao Brasil (CFR)', mostrar: 't' },
+  { id: 'dap-mundo', coluna: 'DAP', nome: 'Fosfato diamônico (DAP)', nivel: 'Golfo dos EUA, embarcado (FOB)', mostrar: 't' },
+  { id: 'milho-mundo', coluna: 'Maize', nome: 'Milho', nivel: 'Golfo dos EUA, embarcado (FOB)', mostrar: 'saca' },
+  { id: 'soja-mundo', coluna: 'Soybeans', nome: 'Soja', nivel: 'Golfo dos EUA, embarcada (FOB)', mostrar: 'saca' },
+  { id: 'farelo-soja-mundo', coluna: 'Soybean meal', nome: 'Farelo de soja', nivel: 'Roterdã, embarcado (FOB)', mostrar: 't' },
 ]
 
 const semAcento = (s) => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim().toUpperCase()
