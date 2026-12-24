@@ -2,7 +2,7 @@ name: Coletar preços da Conab
 
 on:
   schedule:
-    - cron: '17 10 * * *' # todo dia, 7h17 em Brasília
+    - cron: '17 */6 * * *' # a cada 6 horas (0h17, 6h17, 12h17 e 18h17 UTC)
   workflow_dispatch:
 
 permissions:
