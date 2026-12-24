@@ -1,4 +1,5 @@
 name: Coletar preços da Conab
+# Também coleta leite comprado pelos laticínios (IBGE) e importações de lácteos (Comex Stat).
 
 on:
   schedule:
@@ -23,13 +24,16 @@ jobs:
           node-version: 22
       - run: node --test
       - run: node --dns-result-order=ipv4first coletar.mjs
+      - run: node --dns-result-order=ipv4first coletar-leite.mjs
+        if: always()
       - name: Gravar se mudou
+        if: always()
         run: |
           if [ -n "$(git status --porcelain docs)" ]; then
             git config user.name "coletor-precos"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add docs/precos.json
-            git commit -m "Preços da Conab atualizados"
+            git add docs/precos.json docs/leite.json
+            git commit -m "Dados públicos atualizados"
             git push
           else
             echo "Sem mudança."
