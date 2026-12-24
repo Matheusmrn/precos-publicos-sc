@@ -22,7 +22,7 @@ jobs:
         with:
           node-version: 22
       - run: node --test
-      - run: node coletar.mjs
+      - run: node --dns-result-order=ipv4first coletar.mjs
       - name: Gravar se mudou
         run: |
           if [ -n "$(git status --porcelain docs)" ]; then

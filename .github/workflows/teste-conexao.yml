@@ -1,9 +1,0 @@
-name: Teste de conexão
-on: workflow_dispatch
-jobs:
-  t:
-    runs-on: ubuntu-latest
-    steps:
-      - run: curl -4 -sS -o /dev/null --connect-timeout 60 -w "ipv4 %{http_code} %{time_connect}s\n" https://portaldeinformacoes.conab.gov.br/downloads/arquivos/PrecosMensalUF.txt || true
-      - run: curl -sS -o /dev/null --connect-timeout 30 -w "site %{http_code}\n" https://www.conab.gov.br/ || true
-      - run: curl -sS -o /dev/null --connect-timeout 30 -w "barramento %{http_code}\n" https://barramento.conab.gov.br/portal-informacao-api/api/v1/download || true
