@@ -1,55 +1,55 @@
 {
  "versao": 2,
- "coletadoEm": "2026-12-24T21:54:01.173Z",
+ "coletadoEm": "2026-12-26T13:26:54.586Z",
  "fontes": [
   {
    "id": "conab",
    "nome": "Conab (mensal)",
    "descricao": "Preços agropecuários mensais por estado (Portal de Informações)",
    "link": "https://portaldeinformacoes.conab.gov.br/download-arquivos.html",
-   "atualizadoEm": "2026-12-24"
+   "atualizadoEm": "2026-12-26"
   },
   {
    "id": "conab-semanal",
    "nome": "Conab (semanal)",
    "descricao": "Preços agropecuários semanais por estado; aqui, média das semanas do mês",
    "link": "https://portaldeinformacoes.conab.gov.br/download-arquivos.html",
-   "atualizadoEm": "2026-12-24"
+   "atualizadoEm": "2026-12-26"
   },
   {
    "id": "conab-municipios",
    "nome": "Conab (municípios)",
    "descricao": "Preços de insumos e serviços pesquisados em municípios de SC; aqui, média dos municípios no mês",
    "link": "https://portaldeinformacoes.conab.gov.br/download-arquivos.html",
-   "atualizadoEm": "2026-12-24"
+   "atualizadoEm": "2026-12-26"
   },
   {
    "id": "anp",
    "nome": "ANP",
    "descricao": "Levantamento semanal de preços de combustíveis nos postos, média do estado",
    "link": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/precos-revenda-e-de-distribuicao-combustiveis/serie-historica-do-levantamento-de-precos",
-   "atualizadoEm": "2026-12-24"
+   "atualizadoEm": "2026-12-26"
   },
   {
    "id": "aneel",
    "nome": "ANEEL",
    "descricao": "Tarifa homologada da Celesc para consumidor rural em baixa tensão (B2, convencional), sem impostos e sem bandeira (licença ODbL)",
    "link": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
-   "atualizadoEm": "2026-12-24"
+   "atualizadoEm": "2026-12-26"
   },
   {
    "id": "bcb",
    "nome": "Banco Central",
    "descricao": "Dólar PTAX de venda (série 1 do SGS, média do mês) e Selic meta (série 432, valor no fim do mês)",
    "link": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes",
-   "atualizadoEm": "2026-12-24"
+   "atualizadoEm": "2026-12-26"
   },
   {
    "id": "ibge",
    "nome": "IBGE",
    "descricao": "IPCA, a inflação oficial: variação do mês e acumulada em 12 meses (tabela 1737 do SIDRA)",
    "link": "https://sidra.ibge.gov.br/tabela/1737",
-   "atualizadoEm": "2026-12-24"
+   "atualizadoEm": "2026-12-26"
   },
   {
    "id": "banco-mundial",
@@ -701,8 +701,8 @@
     },
     {
      "mes": "2026-12",
-     "valor4": 25700,
-     "n": 1
+     "valor4": 23900,
+     "n": 3
     }
    ]
   },
