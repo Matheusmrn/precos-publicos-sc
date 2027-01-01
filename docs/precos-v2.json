@@ -1,6 +1,6 @@
 {
  "versao": 2,
- "coletadoEm": "2026-12-31T19:59:21.257Z",
+ "coletadoEm": "2027-01-01T07:14:41.374Z",
  "fontes": [
   {
    "id": "conab",
@@ -28,7 +28,7 @@
    "nome": "ANP",
    "descricao": "Levantamento semanal de preços de combustíveis nos postos, média do estado",
    "link": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/precos-revenda-e-de-distribuicao-combustiveis/serie-historica-do-levantamento-de-precos",
-   "atualizadoEm": "2026-12-31"
+   "atualizadoEm": "2027-01-01"
   },
   {
    "id": "aneel",
@@ -42,14 +42,14 @@
    "nome": "Banco Central",
    "descricao": "Dólar PTAX de venda (série 1 do SGS, média do mês) e Selic meta (série 432, valor no fim do mês)",
    "link": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes",
-   "atualizadoEm": "2026-12-31"
+   "atualizadoEm": "2027-01-01"
   },
   {
    "id": "ibge",
    "nome": "IBGE",
    "descricao": "IPCA, a inflação oficial: variação do mês e acumulada em 12 meses (tabela 1737 do SIDRA)",
    "link": "https://sidra.ibge.gov.br/tabela/1737",
-   "atualizadoEm": "2026-12-31"
+   "atualizadoEm": "2027-01-01"
   },
   {
    "id": "banco-mundial",
@@ -5924,6 +5924,10 @@
     },
     {
      "mes": "2026-12",
+     "bp": 1375
+    },
+    {
+     "mes": "2027-01",
      "bp": 1375
     }
    ]
