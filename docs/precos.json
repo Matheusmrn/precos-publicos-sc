@@ -3,8 +3,8 @@
  "fonte": "Conab, Portal de Informações (preços agropecuários mensais por UF)",
  "link": "https://portaldeinformacoes.conab.gov.br/download-arquivos.html",
  "uf": "SC",
- "coletadoEm": "2026-12-31T19:58:39.761Z",
- "arquivoAtualizadoEm": "2026-12-30",
+ "coletadoEm": "2027-01-01T20:01:32.544Z",
+ "arquivoAtualizadoEm": "2027-01-01",
  "series": [
   {
    "id": "milho-produtor",
@@ -70,6 +70,11 @@
     },
     {
      "mes": "2026-11",
+     "valor4": 9700,
+     "n": 1
+    },
+    {
+     "mes": "2026-12",
      "valor4": 9700,
      "n": 1
     }
@@ -141,6 +146,11 @@
      "mes": "2026-11",
      "valor4": 11500,
      "n": 1
+    },
+    {
+     "mes": "2026-12",
+     "valor4": 11800,
+     "n": 1
     }
    ]
   },
@@ -209,6 +219,11 @@
     {
      "mes": "2026-11",
      "valor4": 23400,
+     "n": 1
+    },
+    {
+     "mes": "2026-12",
+     "valor4": 23900,
      "n": 1
     }
    ]
@@ -279,6 +294,11 @@
      "mes": "2026-11",
      "valor4": 25000,
      "n": 1
+    },
+    {
+     "mes": "2026-12",
+     "valor4": 25800,
+     "n": 1
     }
    ]
   },
@@ -348,6 +368,11 @@
      "mes": "2026-11",
      "valor4": 13300,
      "n": 1
+    },
+    {
+     "mes": "2026-12",
+     "valor4": 13400,
+     "n": 1
     }
    ]
   },
@@ -416,6 +441,11 @@
     {
      "mes": "2026-11",
      "valor4": 25700,
+     "n": 1
+    },
+    {
+     "mes": "2026-12",
+     "valor4": 23800,
      "n": 1
     }
    ]

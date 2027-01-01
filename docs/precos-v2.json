@@ -1,27 +1,27 @@
 {
  "versao": 2,
- "coletadoEm": "2027-01-01T07:14:41.374Z",
+ "coletadoEm": "2027-01-01T20:02:16.047Z",
  "fontes": [
   {
    "id": "conab",
    "nome": "Conab (mensal)",
    "descricao": "Preços agropecuários mensais por estado (Portal de Informações)",
    "link": "https://portaldeinformacoes.conab.gov.br/download-arquivos.html",
-   "atualizadoEm": "2026-12-30"
+   "atualizadoEm": "2027-01-01"
   },
   {
    "id": "conab-semanal",
    "nome": "Conab (semanal)",
    "descricao": "Preços agropecuários semanais por estado; aqui, média das semanas do mês",
    "link": "https://portaldeinformacoes.conab.gov.br/download-arquivos.html",
-   "atualizadoEm": "2026-12-31"
+   "atualizadoEm": "2027-01-01"
   },
   {
    "id": "conab-municipios",
    "nome": "Conab (municípios)",
    "descricao": "Preços de insumos e serviços pesquisados em municípios de SC; aqui, média dos municípios no mês",
    "link": "https://portaldeinformacoes.conab.gov.br/download-arquivos.html",
-   "atualizadoEm": "2026-12-31"
+   "atualizadoEm": "2027-01-01"
   },
   {
    "id": "anp",
@@ -129,6 +129,11 @@
      "mes": "2026-11",
      "valor4": 9700,
      "n": 1
+    },
+    {
+     "mes": "2026-12",
+     "valor4": 9700,
+     "n": 1
     }
    ]
   },
@@ -200,6 +205,11 @@
     {
      "mes": "2026-11",
      "valor4": 11500,
+     "n": 1
+    },
+    {
+     "mes": "2026-12",
+     "valor4": 11800,
      "n": 1
     }
    ]
@@ -273,6 +283,11 @@
      "mes": "2026-11",
      "valor4": 23400,
      "n": 1
+    },
+    {
+     "mes": "2026-12",
+     "valor4": 23900,
+     "n": 1
     }
    ]
   },
@@ -344,6 +359,11 @@
     {
      "mes": "2026-11",
      "valor4": 25000,
+     "n": 1
+    },
+    {
+     "mes": "2026-12",
+     "valor4": 25800,
      "n": 1
     }
    ]
@@ -417,6 +437,11 @@
      "mes": "2026-11",
      "valor4": 13300,
      "n": 1
+    },
+    {
+     "mes": "2026-12",
+     "valor4": 13400,
+     "n": 1
     }
    ]
   },
@@ -488,6 +513,11 @@
     {
      "mes": "2026-11",
      "valor4": 25700,
+     "n": 1
+    },
+    {
+     "mes": "2026-12",
+     "valor4": 23800,
      "n": 1
     }
    ]
