@@ -1,34 +1,34 @@
 {
  "versao": 2,
- "coletadoEm": "2027-01-01T20:02:16.047Z",
+ "coletadoEm": "2027-01-02T18:34:39.867Z",
  "fontes": [
   {
    "id": "conab",
    "nome": "Conab (mensal)",
    "descricao": "Preços agropecuários mensais por estado (Portal de Informações)",
    "link": "https://portaldeinformacoes.conab.gov.br/download-arquivos.html",
-   "atualizadoEm": "2027-01-01"
+   "atualizadoEm": "2027-01-02"
   },
   {
    "id": "conab-semanal",
    "nome": "Conab (semanal)",
    "descricao": "Preços agropecuários semanais por estado; aqui, média das semanas do mês",
    "link": "https://portaldeinformacoes.conab.gov.br/download-arquivos.html",
-   "atualizadoEm": "2027-01-01"
+   "atualizadoEm": "2027-01-02"
   },
   {
    "id": "conab-municipios",
    "nome": "Conab (municípios)",
    "descricao": "Preços de insumos e serviços pesquisados em municípios de SC; aqui, média dos municípios no mês",
    "link": "https://portaldeinformacoes.conab.gov.br/download-arquivos.html",
-   "atualizadoEm": "2027-01-01"
+   "atualizadoEm": "2027-01-02"
   },
   {
    "id": "anp",
    "nome": "ANP",
    "descricao": "Levantamento semanal de preços de combustíveis nos postos, média do estado",
    "link": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/precos-revenda-e-de-distribuicao-combustiveis/serie-historica-do-levantamento-de-precos",
-   "atualizadoEm": "2027-01-01"
+   "atualizadoEm": "2027-01-02"
   },
   {
    "id": "aneel",
@@ -42,14 +42,14 @@
    "nome": "Banco Central",
    "descricao": "Dólar PTAX de venda (série 1 do SGS, média do mês) e Selic meta (série 432, valor no fim do mês)",
    "link": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes",
-   "atualizadoEm": "2027-01-01"
+   "atualizadoEm": "2027-01-02"
   },
   {
    "id": "ibge",
    "nome": "IBGE",
    "descricao": "IPCA, a inflação oficial: variação do mês e acumulada em 12 meses (tabela 1737 do SIDRA)",
    "link": "https://sidra.ibge.gov.br/tabela/1737",
-   "atualizadoEm": "2027-01-01"
+   "atualizadoEm": "2027-01-02"
   },
   {
    "id": "banco-mundial",
@@ -731,8 +731,8 @@
     },
     {
      "mes": "2026-12",
-     "valor4": 23875,
-     "n": 4
+     "valor4": 23860,
+     "n": 5
     }
    ]
   },
@@ -808,8 +808,8 @@
     },
     {
      "mes": "2026-12",
-     "valor4": 9675,
-     "n": 4
+     "valor4": 9660,
+     "n": 5
     }
    ]
   },
@@ -885,8 +885,8 @@
     },
     {
      "mes": "2026-12",
-     "valor4": 11750,
-     "n": 4
+     "valor4": 11740,
+     "n": 5
     }
    ]
   },
@@ -962,8 +962,8 @@
     },
     {
      "mes": "2026-12",
-     "valor4": 23900,
-     "n": 4
+     "valor4": 23880,
+     "n": 5
     }
    ]
   },
@@ -1039,8 +1039,8 @@
     },
     {
      "mes": "2026-12",
-     "valor4": 25875,
-     "n": 4
+     "valor4": 25820,
+     "n": 5
     }
    ]
   },
@@ -1117,7 +1117,7 @@
     {
      "mes": "2026-12",
      "valor4": 13400,
-     "n": 4
+     "n": 5
     }
    ]
   },
@@ -1193,8 +1193,8 @@
     },
     {
      "mes": "2026-12",
-     "valor4": 56325,
-     "n": 4
+     "valor4": 56860,
+     "n": 5
     }
    ]
   },
